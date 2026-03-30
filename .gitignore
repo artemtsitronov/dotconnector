@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+
+# Legacy version folder
+dct v1/
+
+# Drawing files at project root
+/*.dct
+/*.dct2
